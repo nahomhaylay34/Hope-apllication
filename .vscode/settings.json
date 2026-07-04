@@ -1,4 +1,8 @@
 {
+  // Prevent VS Code from attempting to download external JSON schemas (schemastore) — avoids warnings when offline or blocked
+  "json.schemaDownload.enable": false,
+  // Optional: keep JSON validation enabled
+  "json.validate.enable": true,
   "editor.codeActionsOnSave": {
     "source.fixAll": "explicit",
     "source.organizeImports": "explicit",

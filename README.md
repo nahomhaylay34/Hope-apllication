@@ -1,50 +1,89 @@
-# Welcome to your Expo app 👋
+# Hope
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Hope is a modern React Native productivity application designed to help users organize their daily life, plan important tasks, and stay motivated through progress tracking. The app combines task management, calendar-style planning, analytics, and personal history into one clean mobile experience.
 
-## Get started
+## Overview
 
-1. Install dependencies
+Hope is built as a full-featured mobile app for people who want a simple but powerful way to manage their responsibilities. It allows users to create tasks with details such as title, description, date, time, priority, and category, then view and update them from a daily dashboard or a planner view.
 
-   ```bash
-   npm install
-   ```
+The application is designed around a practical workflow:
 
-2. Start the app
+- Capture tasks quickly when ideas come up.
+- Organize them by date and priority.
+- Review progress each day from the home screen.
+- Use analytics to understand productivity patterns.
+- Revisit past tasks and recover work that was deleted or delayed.
 
-   ```bash
-   npx expo start
-   ```
+## What the application includes
 
-In the output, you'll find options to open the app in a
+### 1. Smart task management
+- Create new tasks with a structured form.
+- Add quick tasks directly from the home screen.
+- Mark tasks as completed or in progress.
+- Delete tasks with undo support for a smoother experience.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### 2. Daily productivity dashboard
+- View a personalized greeting and today’s date.
+- See only today’s tasks in the main home screen.
+- Track daily progress with a visual completion ring.
+- Perform quick actions such as complete, start, or remove tasks.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### 3. Planner and scheduling
+- Browse tasks across a long-range calendar-style planner.
+- Select a day and review tasks scheduled for that date.
+- Add planned tasks with date and time information.
+- Keep future responsibilities visible and organized.
 
-## Get a fresh project
+### 4. Analytics and productivity insights
+- Monitor task completion rates.
+- Review productivity streaks.
+- Analyze tasks by category and priority.
+- Get a better sense of progress over time.
 
-When you're ready, run:
+### 5. History and task recovery
+- Review completed, missed, and deleted tasks.
+- Search through task history.
+- Restore deleted tasks when needed.
+- Duplicate tasks to today or the next day for repeated routines.
+
+### 6. User experience and personalization
+- Support for authentication screens such as welcome, login, signup, and password recovery.
+- Persistent user-specific task storage.
+- Theme support with light and dark mode.
+- Local notifications and calendar integration to support reminders and planning.
+
+## Technology stack
+
+Hope is built with:
+
+- React Native for the mobile application experience
+- Expo and Expo Router for navigation and app structure
+- TypeScript for safer, more maintainable code
+- AsyncStorage for local persistence
+- Expo Notifications and Expo Calendar for reminders and scheduling
+- Expo Local Authentication for secure authentication-related flows
+
+## Project structure
+
+The project is organized into clear folders for screens, shared UI, theme support, notifications, and utilities:
+
+- app/ contains the main application screens and navigation flow
+- components/ holds reusable UI elements
+- constants/ and theme/ provide shared styling and theming logic
+- utils/ contains helper modules for calendar and notification features
+
+## Getting started
+
+Install dependencies and run the app locally:
 
 ```bash
-npm run reset-project
+npm install
+npm start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+You can then run the app in Expo Go or on an emulator/simulator.
 
-## Learn more
+## Repository
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+This project is being prepared for publishing to GitHub at:
+https://github.com/nahomhaylay34/Hope-apllication
